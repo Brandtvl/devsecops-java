@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>app</groupId>
-    <artifactId>calculator</artifactId>
+    <artifactId>patterns</artifactId>
     <version>1.0</version>
     <packaging>jar</packaging>
 
@@ -24,7 +24,7 @@
     </dependencies>
 
     <build>
-        <finalName>calculator</finalName>
+        <finalName>patterns</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
